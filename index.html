@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Aglatopper</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="logo.png" />
+    <link rel="apple-touch-icon" href="logo.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#home"><img src="logo.png" alt="" />AglaTopper</a>
+      <nav>
+        <a href="#home">Home</a><a href="#classes">Classes</a
+        ><a href="#add">Add video</a>
+      </nav>
+    </header>
+    <main>
+      <section id="home" class="hero">
+        <div>
+          <h1>Boost Your Studies With AGLATOPPERS.</h1>
+          <p>Watch Recorded Lectures Online.</p>
+          <a class="btn" href="#classes">Start Learning</a>
+        </div>
+        <img src="banner.png" height="390px" width="720px" />
+      </section>
+      <section id="player" hidden>
+        <div id="screen"></div>
+        <h2 id="now"></h2>
+        <p id="msg"></p>
+        <button class="btn" id="close">Close player</button>
+      </section>
+      <section id="classes">
+        <h2>Abhay 2027</h2>
+        <input
+          id="search"
+          type="search"
+          placeholder="Search"
+          aria-label="Search classes"
+        />
+        <div id="grid"></div>
+      </section>
+      <section id="add">
+        <h2><b>Admin Section</b></h2>
+        <form id="form">
+          <input name="title" placeholder="Title" required />
+          <input name="subject" placeholder="Subject" required />
+          <input name="url" type="url" placeholder="Link" required />
+          <button class="btn">Add video</button>
+        </form>
+        <p>Fully Online Video Streaming | No Downloads Available &cross;</p>
+      </section>
+    </main>
+    <footer>
+      <p class="glitch" data-text="Made with Love - Anurag Kashyap">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Made with
+        &hearts; - Anurag Kashyap
+      </p>
+      <small>© 2026 Aglatopper</small>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
+    <script src="videos.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
