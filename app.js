@@ -29,8 +29,8 @@ function play(v) {
   $("#screen").append(el);
   $("#player").scrollIntoView();
 }
-const SUBJECTS = [...new Set(["Physics", "Chemistry", "Maths", "Biology", "English", ...VIDEOS.map(v => v.subject)])];
-let active = "All";
+const SUBJECTS = [...new Set(["Physics", "Chemistry", "Maths", "Biology", "English", "SST", ...VIDEOS.map(v => v.subject)])];
+let current = "Physics";
 function make(tag, cls, text) {
   const e = document.createElement(tag);
   e.className = cls; e.textContent = text || "";
@@ -38,25 +38,19 @@ function make(tag, cls, text) {
 }
 function render() {
   const q = $("#search").value.toLowerCase();
-  $("#tabs").replaceChildren(...["All", ...SUBJECTS].map(s => {
-    const b = make("button", s === active ? "tab on" : "tab", s);
-    b.onclick = () => { active = s; render(); };
+  const list = VIDEOS.filter(v => v.subject === current && v.title.toLowerCase().includes(q));
+  $("#list").replaceChildren(...list.map(v => {
+    const b = make("button", "card clay");
+    b.append(make("i", "", "▶"), make("h3", "", v.title));
+    b.onclick = () => play(v);
     return b;
   }));
-  $("#subjects").replaceChildren(...SUBJECTS.filter(s => active === "All" || s === active).map(s => {
-    const box = make("section", "subject"), grid = make("div", "grid");
-    const list = VIDEOS.filter(v => v.subject === s && (v.title + s).toLowerCase().includes(q));
-    grid.append(...list.map(v => {
-      const b = make("button", "card clay");
-      b.append(make("i", "", "▶"), make("h3", "", v.title));
-      b.onclick = () => play(v);
-      return b;
-    }));
-    if (!list.length) grid.append(make("p", "", q ? "No matching lectures." : "No lectures yet."));
-    box.append(make("h3", "", s), grid);
-    return box;
-  }));
+  if (!list.length) $("#list").append(make("p", "", q ? "No matching lectures." : "No lectures yet."));
 }
+const sel = $("#subject");
+SUBJECTS.forEach(s => sel.append(new Option(s, s)));
+sel.value = current;
+sel.onchange = () => { current = sel.value; render(); };
 $("#search").oninput = render;
 $("#close").onclick = () => { stop(); $("#player").hidden = true; };
 render();

@@ -61,3 +61,19 @@ header{justify-content:flex-start}
  header{justify-content:center}
  body{padding-bottom:80px}
 }
+
+/* Notebook Bold theme */
+body{background:#fff8e1;color:#111}
+body::before{background:radial-gradient(#d9c98f 1.5px,transparent 1.5px) 0 0/22px 22px,#fff8e1}
+body .clay,body .tab:not(.on),body input,body select,body footer.clay{background:#fff;color:#111;border:3px solid #111;box-shadow:6px 6px 0 #111;backdrop-filter:none;border-radius:14px}
+body footer.clay{background:#ffd23f;color:#111}
+body input::placeholder{color:#666}body .card i{background:#111;color:#ffd23f}
+body .btn,body .tab.on{background:#ff5a5f;color:#111;border:3px solid #111;box-shadow:4px 4px 0 #111}
+body .glitch{text-shadow:none;color:#111}body .glitch::after{display:none}body nav.clay{background:#ffd23f}
+.controls{display:flex;gap:14px;margin:18px 0}
+.controls select{flex:0 0 220px;font-weight:700}
+.controls input{flex:1}
+#list{margin-top:6px}
+#list p{grid-column:1/-1}
+#err{font-weight:700;color:#d6001c}
+@media(max-width:700px){.controls{flex-direction:column}.controls select{flex:none}}
