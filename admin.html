@@ -21,15 +21,28 @@
 </section>
 <section class="clay" id="panel" hidden>
  <h1>Admin Section</h1>
- <p>1. Add videos. 2. Download videos.js. 3. Replace the old file on your host.</p>
+ <p>1. Add videos and PDFs. 2. Download videos.js. 3. Replace the old file on your host.</p>
+ <h2 class="sm">Add a video</h2>
  <form id="form">
-  <input name="title" placeholder="Title" required>
-  <select name="subject" required><option>Physics</option><option>Chemistry</option><option>Maths</option><option>Biology</option><option>English</option><option>SST</option></select>
-  <input name="url" type="url" placeholder="Link" required>
+  <input name="title" placeholder="Lecture title" required>
+  <select name="subject" class="subjects" required></select>
+  <input name="url" type="url" placeholder="Video link" required>
   <button class="btn">Add video</button>
  </form>
+ <hr>
+ <h2 class="sm">Add a PDF to a lecture</h2>
+ <form id="pdfForm">
+  <input name="title" placeholder="PDF name (e.g. Chapter 3 Notes)" required>
+  <input name="url" type="url" placeholder="PDF link" required>
+  <select id="pdfSubject" class="subjects" aria-label="Subject"></select>
+  <select id="lecture" name="lecture" aria-label="Lecture"></select>
+  <button class="btn">Add PDF</button>
+ </form>
+ <p id="pdfMsg"></p>
+ <hr>
+ <h2 class="sm">Waiting to publish</h2>
  <ul id="drafts"></ul>
- <button class="btn" id="export">Download videos.js</button> <button class="btn" id="relock" type="button">Lock</button>
+ <button class="btn" id="export">Download videos.js</button> <button class="btn" id="clear" type="button">Clear list</button> <button class="btn" id="relock" type="button">Lock</button>
 </section>
 </main>
 <footer class="clay"><p class="glitch" data-text="Made with ♥ - Anurag Kashyap">Made with ♥ - Anurag Kashyap</p><small>© 2026 Aglatopper · <a href="admin.html">Admin</a></small></footer>

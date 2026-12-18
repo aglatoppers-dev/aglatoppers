@@ -77,3 +77,16 @@ body .glitch{text-shadow:none;color:#111}body .glitch::after{display:none}body n
 #list p{grid-column:1/-1}
 #err{font-weight:700;color:#d6001c}
 @media(max-width:700px){.controls{flex-direction:column}.controls select{flex:none}}
+
+#subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin:18px 0}
+.sub{display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 8px;cursor:pointer;font:inherit;color:#111;background:#fff;border:3px solid #111;border-radius:14px;box-shadow:5px 5px 0 #111}
+.sub .e{font-size:1.8rem;line-height:1.2}
+.sub b{font-family:"Baloo 2",system-ui,sans-serif;font-size:1.05rem}
+.sub small{font-size:.78rem;color:#555}
+.sub.on{background:#ffd23f;transform:translate(2px,2px);box-shadow:3px 3px 0 #111}
+.watch{display:block;width:100%;padding:0;border:0;background:none;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.pdfs{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+a.pdf{display:block;padding:8px 12px;background:#ffd23f;border:3px solid #111;border-radius:10px;box-shadow:3px 3px 0 #111;font-weight:700;font-size:.9rem;overflow-wrap:anywhere}
+h2.sm{font-size:1.3rem;margin:24px 0 10px}
+hr{border:0;border-top:3px dashed #111;margin:24px 0}
+@media(max-width:700px){#subjects{grid-template-columns:repeat(3,1fr);gap:10px}.sub{padding:10px 4px}}
