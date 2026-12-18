@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Aglatopper Admin</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="clay"><a class="logo" href="index.html"><img src="logo.png" alt="">AglaTopper</a></header>
+<nav class="clay"><a href="index.html">Home</a><a href="admin.html">Admin</a></nav>
+<main>
+<section class="clay">
+ <h1>Admin Section</h1>
+ <p>1. Add videos. 2. Download videos.js. 3. Replace the old file on your host.</p>
+ <form id="form">
+  <input name="title" placeholder="Title" required>
+  <select name="subject" required><option>Physics</option><option>Chemistry</option><option>Maths</option><option>Biology</option><option>English</option></select>
+  <input name="url" type="url" placeholder="Link" required>
+  <button class="btn">Add video</button>
+ </form>
+ <ul id="drafts"></ul>
+ <button class="btn" id="export">Download videos.js</button>
+</section>
+</main>
+<footer class="clay"><p class="glitch" data-text="Made with ♥ - Anurag Kashyap">Made with ♥ - Anurag Kashyap</p><small>© 2026 Aglatopper · <a href="admin.html">Admin</a></small></footer>
+<script src="videos.js"></script>
+<script src="admin.js"></script>
+</body></html>
