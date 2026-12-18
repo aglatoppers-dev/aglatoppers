@@ -31,8 +31,19 @@ function play(v) {
   $("#screen").append(el);
   $("#player").scrollIntoView();
 }
+let localV = [], localP = [];
+try { localV = JSON.parse(localStorage.getItem("agla")) || []; localP = JSON.parse(localStorage.getItem("aglaPdf")) || []; } catch (e) {}
+const kk = v => v.subject + "||" + v.url;
+const merged = new Map(DATA.map(v => [kk(v), { ...v, pdfs: [...(v.pdfs || [])] }]));
+let pending = 0;
+localV.forEach(v => { if (!merged.has(kk(v))) { merged.set(kk(v), { title: v.title, subject: v.subject, url: v.url, pdfs: [], isNew: true }); pending++; } });
+localP.forEach(p => {
+  const v = merged.get(p.key);
+  if (v && !v.pdfs.some(x => x.url === p.url)) { v.pdfs.push({ title: p.title, url: p.url, isNew: true }); pending++; }
+});
+const ALL = [...merged.values()];
 const ICONS = { Physics: "⚛️", Chemistry: "🧪", Maths: "➗", Biology: "🧬", English: "📖", SST: "🌍" };
-const SUBJECTS = [...new Set(["Physics", "Chemistry", "Maths", "Biology", "English", "SST", ...DATA.map(v => v.subject)])];
+const SUBJECTS = [...new Set(["Physics", "Chemistry", "Maths", "Biology", "English", "SST", ...ALL.map(v => v.subject)])];
 let current = "Physics";
 function make(tag, cls, text) {
   const e = document.createElement(tag);
@@ -42,23 +53,23 @@ function make(tag, cls, text) {
 function render() {
   const q = $("#search").value.toLowerCase();
   $("#subjects").replaceChildren(...SUBJECTS.map(s => {
-    const n = DATA.filter(v => v.subject === s).length;
+    const n = ALL.filter(v => v.subject === s).length;
     const b = make("button", s === current ? "sub on" : "sub");
     b.append(make("span", "e", ICONS[s] || "📚"), make("b", "", s), make("small", "", n + (n === 1 ? " lecture" : " lectures")));
     b.onclick = () => { current = s; render(); };
     return b;
   }));
-  const list = DATA.filter(v => v.subject === current && v.title.toLowerCase().includes(q));
+  const list = ALL.filter(v => v.subject === current && v.title.toLowerCase().includes(q));
   $("#list").replaceChildren(...list.map(v => {
     const card = make("div", "card clay"), w = make("button", "watch");
-    w.append(make("i", "", "▶"), make("h3", "", v.title));
+    w.append(make("i", "", "▶"), make("h3", "", v.title + (v.isNew ? " (new)" : "")));
     w.onclick = () => play(v);
     card.append(w);
     const pdfs = (v.pdfs || []).filter(p => /^https?:\/\//i.test(p.url));
     if (pdfs.length) {
       const box = make("div", "pdfs");
       pdfs.forEach(p => {
-        const l = make("a", "pdf", "📄 " + p.title);
+        const l = make("a", "pdf", "📄 " + p.title + (p.isNew ? " (new)" : ""));
         l.href = p.url; l.target = "_blank"; l.rel = "noopener noreferrer";
         box.append(l);
       });
@@ -67,6 +78,10 @@ function render() {
     return card;
   }));
   if (!list.length) $("#list").append(make("p", "", BROKEN ? "Videos could not load. Check videos.js." : q ? "No matching lectures." : "No lectures yet."));
+}
+if (pending) {
+  const n = make("p", "err", pending + " new item(s) are showing only on this device. To show them to everyone: Admin > Download videos.js > replace the old file > upload again.");
+  $("#subjects").before(n);
 }
 $("#search").oninput = render;
 $("#close").onclick = () => { stop(); $("#player").hidden = true; };
