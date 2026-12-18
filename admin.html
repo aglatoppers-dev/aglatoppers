@@ -14,6 +14,7 @@
 <header class="clay"><a class="logo" href="index.html"><img src="logo.png" alt="">AglaTopper</a></header>
 <nav class="clay"><a href="index.html">Home</a><a href="admin.html">Admin</a></nav>
 <main>
+<p id="fatal" class="err" hidden></p>
 <section class="clay" id="lock">
  <h1>Admin Login</h1>
  <form id="login"><input id="pw" type="password" inputmode="numeric" placeholder="Password" autocomplete="off" required><button class="btn">Unlock</button></form>
@@ -21,6 +22,7 @@
 </section>
 <section class="clay" id="panel" hidden>
  <h1>Admin Section</h1>
+ <p id="warn" class="err" hidden>videos.js is broken or not loading. Use the clean videos.js from the zip. If you publish now, only the videos added here will be saved.</p>
  <p>1. Add videos and PDFs. 2. Download videos.js. 3. Replace the old file on your host.</p>
  <h2 class="sm">Add a video</h2>
  <form id="form">
@@ -29,6 +31,7 @@
   <input name="url" type="url" placeholder="Video link" required>
   <button class="btn">Add video</button>
  </form>
+ <p id="vidMsg"></p>
  <hr>
  <h2 class="sm">Add a PDF to a lecture</h2>
  <form id="pdfForm">
@@ -42,7 +45,12 @@
  <hr>
  <h2 class="sm">Waiting to publish</h2>
  <ul id="drafts"></ul>
- <button class="btn" id="export">Download videos.js</button> <button class="btn" id="clear" type="button">Clear list</button> <button class="btn" id="relock" type="button">Lock</button>
+ <button class="btn" id="export">Download videos.js</button>
+ <button class="btn" id="show" type="button">Show / Copy code</button>
+ <button class="btn" id="clear" type="button">Clear list</button>
+ <button class="btn" id="relock" type="button">Lock</button>
+ <textarea id="out" rows="10" readonly hidden></textarea>
+ <button class="btn" id="copy" type="button" hidden>Copy code</button> <span id="copyMsg"></span>
 </section>
 </main>
 <footer class="clay"><p class="glitch" data-text="Made with ♥ - Anurag Kashyap">Made with ♥ - Anurag Kashyap</p><small>© 2026 Aglatopper · <a href="admin.html">Admin</a></small></footer>

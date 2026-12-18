@@ -90,3 +90,8 @@ a.pdf{display:block;padding:8px 12px;background:#ffd23f;border:3px solid #111;bo
 h2.sm{font-size:1.3rem;margin:24px 0 10px}
 hr{border:0;border-top:3px dashed #111;margin:24px 0}
 @media(max-width:700px){#subjects{grid-template-columns:repeat(3,1fr);gap:10px}.sub{padding:10px 4px}}
+
+.err{padding:10px 14px;background:#ffe3e3;border:3px solid #d6001c;border-radius:12px;color:#7a0010;font-weight:700}
+#fatal{margin:12px 0}
+textarea{width:100%;margin-top:14px;padding:12px;border:3px solid #111;border-radius:14px;background:#fff;color:#111;font:13px/1.4 ui-monospace,Menlo,Consolas,monospace}
+#panel .btn{margin:4px 4px 4px 0}
