@@ -1,15 +1,21 @@
 const VIDEOS = [
   {
-    "title": "Sample video (MP4)",
-    "subject": "Physics",
-    "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
-    "pdfs": []
+    "title": "World Of Numbers L1",
+    "subject": "Maths",
+    "url": "https://www.youtube.com/watch?v=ai3lVTOROHY",
+    "pdfs": [{
+        "title": "L1 Class Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//7753341_161_20261215184037568%20%281%29.pdf"
+      }]
   },
   {
-    "title": "Sample stream (HLS)",
-    "subject": "Physics",
-    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
-    "pdfs": []
+    "title": "Cell L1",
+    "subject": "Biology",
+    "url": "https://www.youtube.com/watch?v=rnpIhKwtEKg",
+    "pdfs": [{
+        "title": "L1 Class Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//4721824_148_Cell%20The%20Building%20Block%20of%20Life%20L1.pdf"
+      }]
   },
   {
     "title": "Understanding Social Science L1",
@@ -45,7 +51,7 @@ const VIDEOS = [
     ]
   },
   {
-    "title": "Describing Motion L1",
+    "title": "Cell L3 | Describing Motion L1",
     "subject": "Physics",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4955190/179759906585018210315/179759906585018210315_8210315.m3u8",
     "pdfs": []
