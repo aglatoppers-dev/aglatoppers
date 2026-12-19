@@ -67,7 +67,7 @@ const VIDEOS = [
     "pdfs": []
   },
   {
-    "title": "Describing Motion L3",
+    "title": "Describing Motion L2",
     "subject": "Physics",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4955969/179768537252168210315/179768537252168210315_8210315.m3u8",
     "pdfs": []
