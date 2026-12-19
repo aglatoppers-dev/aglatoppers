@@ -42,8 +42,8 @@ localP.forEach(p => {
   if (v && !v.pdfs.some(x => x.url === p.url)) { v.pdfs.push({ title: p.title, url: p.url, isNew: true }); pending++; }
 });
 const ALL = [...merged.values()];
-const ICONS = { Physics: "⚛️", Chemistry: "🧪", Maths: "➗", Biology: "🧬", English: "📖", SST: "🌍" };
-const SUBJECTS = [...new Set(["Physics", "Chemistry", "Maths", "Biology", "English", "SST", ...ALL.map(v => v.subject)])];
+const ICONS = { Physics: "⚛️", Chemistry: "🧪", Maths: "➗", Biology: "🧬", Notices: "📖", SST: "🌍" };
+const SUBJECTS = [...new Set(["Physics", "Chemistry", "Maths", "Biology", "Notices", "SST", ...ALL.map(v => v.subject)])];
 let current = "Physics";
 function make(tag, cls, text) {
   const e = document.createElement(tag);
