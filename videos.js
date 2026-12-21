@@ -67,9 +67,21 @@ const VIDEOS = [
     "pdfs": []
   },
   {
-    "title": "Describing Motion L2",
+    "title": "Describing Motion L3",
     "subject": "Physics",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4955969/179768537252168210315/179768537252168210315_8210315.m3u8",
+    "pdfs": []
+  },
+  {
+    "title": "Introduction To Linear Polynomial L1",
+    "subject": "Maths",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4957083/179785791881271664920/179785791881271664920_1664920.m3u8",
+    "pdfs": []
+  },
+  {
+    "title": "Building Blocks In Economics L1",
+    "subject": "SST",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4957258/179786950055811304992/179786950055811304992_1304992.m3u8",
     "pdfs": []
   }
 ];
