@@ -83,5 +83,11 @@ const VIDEOS = [
     "subject": "SST",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4957258/179786950055811304992/179786950055811304992_1304992.m3u8",
     "pdfs": []
+  },
+  {
+    "title": "Democracy ",
+    "subject": "SST",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4958219/179795559493221304992/179795559493221304992_1304992.m3u8",
+    "pdfs": []
   }
 ];
