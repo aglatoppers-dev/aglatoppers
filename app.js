@@ -42,8 +42,46 @@ localP.forEach(p => {
   if (v && !v.pdfs.some(x => x.url === p.url)) { v.pdfs.push({ title: p.title, url: p.url, isNew: true }); pending++; }
 });
 const ALL = [...merged.values()];
-const ICONS = { Physics: "⚛️", Chemistry: "🧪", Maths: "➗", Biology: "🧬", Notices: "📖", SST: "🌍" };
-const SUBJECTS = [...new Set(["Physics", "Chemistry", "Maths", "Biology", "Notices", "SST", ...ALL.map(v => v.subject)])];
+const PL = typeof PLANNER !== "undefined" && PLANNER ? PLANNER : {};
+let plan = { timetable: PL.timetable || "", weekly: PL.weekly || "", label: PL.label || "" };
+try {
+  const d = JSON.parse(localStorage.getItem("aglaPlan"));
+  if (d && (d.timetable !== plan.timetable || d.weekly !== plan.weekly || d.label !== plan.label)) { plan = { ...plan, ...d }; pending++; }
+} catch (e) {}
+const PLAN_IDS = ["timetable", "weekly"];
+function setupPlan(id, url, label) {
+  const sec = $("#" + id);
+  if (!/^(https?:\/\/|img\/)/i.test(url || "")) return;
+  sec.dataset.url = url; sec.dataset.label = label || "";
+  sec.querySelector(".open").href = url;
+}
+function openPlan(id) {
+  PLAN_IDS.forEach(x => { $("#" + x).hidden = true; });
+  const sec = $("#" + id);
+  if (!sec || !sec.dataset.url) return;
+  const img = sec.querySelector("img");
+  if (!img.getAttribute("src")) {
+    img.onerror = () => { img.hidden = true; sec.querySelector(".fail").hidden = false; };
+    img.src = sec.dataset.url;
+  }
+  const l = sec.querySelector(".label");
+  if (l) { l.textContent = sec.dataset.label; l.hidden = !sec.dataset.label; }
+  sec.hidden = false;
+  sec.scrollIntoView();
+}
+setupPlan("timetable", plan.timetable);
+setupPlan("weekly", plan.weekly, plan.label);
+document.querySelectorAll("nav a").forEach(link => {
+  const id = PLAN_IDS.find(x => link.getAttribute("href").endsWith("#" + x));
+  link.addEventListener("click", ev => {
+    if (id) { ev.preventDefault(); history.replaceState(null, "", "#" + id); openPlan(id); }
+    else PLAN_IDS.forEach(x => { $("#" + x).hidden = true; });
+  });
+});
+document.querySelectorAll(".closeplan").forEach(btn => btn.onclick = () => PLAN_IDS.forEach(x => { $("#" + x).hidden = true; }));
+if (PLAN_IDS.includes(location.hash.slice(1))) openPlan(location.hash.slice(1));
+const ICONS = { Physics: "⚛️", Chemistry: "🧪", Maths: "➗", Biology: "🧬", English: "📖", SST: "🌍" };
+const SUBJECTS = [...new Set(["Physics", "Chemistry", "Maths", "Biology", "English", "SST", ...ALL.map(v => v.subject)])];
 let current = "Physics";
 function make(tag, cls, text) {
   const e = document.createElement(tag);

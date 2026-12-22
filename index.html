@@ -11,7 +11,7 @@
 </head>
 <body>
 <header class="clay"><a class="logo" href="index.html"><img src="logo.png" alt="">AglaTopper</a></header>
-<nav class="clay"><a href="index.html#home">Home</a><a href="index.html#classes">Classes</a></nav>
+<nav class="clay"><a href="index.html#home">Home</a><a href="index.html#classes">Classes</a><a href="index.html#timetable">Timetable</a><a href="index.html#weekly">Planner</a></nav>
 <main>
 <section id="home" class="hero clay">
  <div><h1>Boost Your Studies With AGLATOPPERS.</h1><p>Watch Recorded Lectures Online.</p><a class="btn" href="#classes">Start Learning</a></div>
@@ -19,14 +19,32 @@
 </section>
 <section id="player" class="clay" hidden><div id="screen"></div><h2 id="now"></h2><p id="msg"></p><button class="btn" id="close">Close player</button></section>
 <section id="classes">
- <h2>अभय 2027</h2>
+ <h2>Abhay 2027</h2>
  <div id="subjects"></div>
  <div class="controls"><input id="search" type="search" placeholder="Search in this subject" aria-label="Search lectures"></div>
  <div id="list" class="grid"></div>
 </section>
+<section id="timetable" class="clay plan" hidden>
+ <h2>Timetable</h2>
+ <img alt="Timetable" referrerpolicy="no-referrer">
+ <p class="fail err" hidden>Image could not load from the link.</p>
+ <a class="btn open" target="_blank" rel="noopener noreferrer">Open full size</a>
+ <button class="btn closeplan" type="button">Close</button>
+</section>
+<section id="weekly" class="clay plan" hidden>
+ <h2>Weekly Planner</h2>
+ <p class="label"></p>
+ <img alt="Weekly planner" referrerpolicy="no-referrer">
+ <p class="fail err" hidden>Image could not load from the link.</p>
+ <a class="btn open" target="_blank" rel="noopener noreferrer">Open full size</a>
+ <button class="btn closeplan" type="button">Close</button>
+</section>
 </main>
-<footer class="clay"><p class="glitch" data-text="Made with ♥ - Anonymous">Made with ♥ - Anonymous</p><small>© 2026 Aglatopper · <a href="admin.html">Admin</a></small></footer>
+<footer class="clay"><p class="glitch" data-text="Made with ♥ - Anurag Kashyap">Made with ♥ - Anurag Kashyap</p><small>© 2026 Aglatopper · <a href="admin.html">Admin</a></small></footer>
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
 <script src="videos.js"></script>
+<script src="planner.js"></script>
 <script src="app.js"></script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body></html>

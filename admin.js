@@ -59,6 +59,7 @@ $("#form").onsubmit = e => {
   e.preventDefault();
   drafts.push(Object.fromEntries(new FormData(e.target)));
   e.target.reset(); save();
+
   $("#vidMsg").textContent = "Video added. Now download or copy videos.js below.";
 };
 $("#pdfSubject").onchange = fillLectures;
@@ -84,3 +85,27 @@ $("#copy").onclick = async () => {
 };
 $("#clear").onclick = () => { drafts = []; pdfDrafts = []; $("#out").value = ""; save(); };
 save();
+
+// ----- Timetable & weekly planner -----
+const PBASE = typeof PLANNER !== "undefined" && PLANNER ? PLANNER : {};
+let plan = { timetable: PBASE.timetable || "", weekly: PBASE.weekly || "", label: PBASE.label || "" };
+try { plan = { ...plan, ...(JSON.parse(localStorage.getItem("aglaPlan")) || {}) }; } catch (e) {}
+const pf = $("#planForm");
+pf.timetable.value = plan.timetable; pf.weekly.value = plan.weekly; pf.label.value = plan.label;
+const planCode = () => "const PLANNER = " + JSON.stringify(plan, null, 2) + ";\n";
+pf.onsubmit = e => {
+  e.preventDefault();
+  plan = { timetable: pf.timetable.value.trim(), weekly: pf.weekly.value.trim(), label: pf.label.value.trim() };
+  try { localStorage.setItem("aglaPlan", JSON.stringify(plan)); } catch (err) {}
+  $("#planMsg").textContent = "Saved on this device. Now download or copy planner.js and replace the old file to make it live for everyone.";
+};
+$("#planDl").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([planCode()], { type: "text/javascript" }));
+  a.download = "planner.js";
+  document.body.append(a); a.click(); a.remove();
+};
+$("#planShow").onclick = async () => {
+  const o = $("#planOut"); o.hidden = false; o.value = planCode(); o.select();
+  try { await navigator.clipboard.writeText(o.value); $("#planMsg").textContent = "Code copied. Paste it into planner.js."; } catch (err) {}
+};

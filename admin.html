@@ -43,6 +43,18 @@
  </form>
  <p id="pdfMsg"></p>
  <hr>
+ <h2 class="sm">Timetable &amp; Weekly Planner</h2>
+ <form id="planForm">
+  <input name="timetable" pattern="(https?://|img/).+" placeholder="Timetable image link or img/timetable.jpg" required>
+  <input name="weekly" pattern="(https?://|img/).+" placeholder="Weekly planner link or img/weekly2.jpg (change every week)" required>
+  <input name="label" placeholder="Week label (e.g. 22 Dec - 28 Dec)">
+  <button class="btn">Save planner</button>
+ </form>
+ <p id="planMsg"></p>
+ <button class="btn" id="planDl" type="button">Download planner.js</button>
+ <button class="btn" id="planShow" type="button">Show / Copy planner code</button>
+ <textarea id="planOut" rows="8" readonly hidden></textarea>
+ <hr>
  <h2 class="sm">Waiting to publish</h2>
  <ul id="drafts"></ul>
  <button class="btn" id="export">Download videos.js</button>
@@ -55,5 +67,6 @@
 </main>
 <footer class="clay"><p class="glitch" data-text="Made with ♥ - Anurag Kashyap">Made with ♥ - Anurag Kashyap</p><small>© 2026 Aglatopper · <a href="admin.html">Admin</a></small></footer>
 <script src="videos.js"></script>
+<script src="planner.js"></script>
 <script src="admin.js"></script>
 </body></html>
