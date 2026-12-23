@@ -91,9 +91,15 @@ const VIDEOS = [
     "pdfs": []
   },
   {
-    "title": "Describing Motion L3",
+    "title": "Motion L3",
     "subject": "Physics",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4959044/179803124767838210315/179803124767838210315_8210315.m3u8",
+    "pdfs": []
+  },
+  {
+    "title": "Democracy L2",
+    "subject": "SST",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4959254/179804064231421304992/179804064231421304992_1304992.m3u8",
     "pdfs": []
   }
 ];
