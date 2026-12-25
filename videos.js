@@ -58,48 +58,89 @@ const VIDEOS = [
     "title": "Describing Motion L1",
     "subject": "Physics",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4955190/179759906585018210315/179759906585018210315_8210315.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Describing Motion Around us L1",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1543042_161_1%20%2812%29.pdf"
+      }
+    ]
   },
   {
     "title": "World Of Numbers L3",
     "subject": "Maths",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4956091/179769597481681664920/179769597481681664920_1664920.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Numbers L3",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//99788_161_20261219213106457.pdf"
+      }
+    ]
   },
   {
     "title": "Describing Motion L2",
     "subject": "Physics",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4955969/179768537252168210315/179768537252168210315_8210315.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Motion L2",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//4434970_161_1%20%2814%29.pdf"
+      }
+    ]
   },
   {
     "title": "Introduction To Linear Polynomial L1",
     "subject": "Maths",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4957083/179785791881271664920/179785791881271664920_1664920.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Numbers + Polynomial L1",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1768365_161_20261221182923172%20%281%29.pdf"
+      }
+    ]
   },
   {
     "title": "Building Blocks In Economics L1",
     "subject": "SST",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4957258/179786950055811304992/179786950055811304992_1304992.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Building Blocks L1",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1821560_147_digraj%20sir%20abhy%20batch%20final%2009%20class.pdf"
+      }
+    ]
   },
   {
     "title": "Democracy ",
     "subject": "SST",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4958219/179795559493221304992/179795559493221304992_1304992.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Democracy L1",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//4901662_147_Democracy%20full%20chapter.pdf"
+      }
+    ]
   },
   {
     "title": "Motion L3",
     "subject": "Physics",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4959044/179803124767838210315/179803124767838210315_8210315.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Motion L3",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//4220772_161_20261223183802279.pdf"
+      }
+    ]
   },
   {
     "title": "Democracy L2",
     "subject": "SST",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4959254/179804064231421304992/179804064231421304992_1304992.m3u8",
+    "pdfs": []
+  },
+  {
+    "title": "Exploring Mixtures and Their Separation | L1",
+    "subject": "Chemistry",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4960745/179820476624648210315/179820476624648210315_8210315.m3u8",
     "pdfs": []
   }
 ];
