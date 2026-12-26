@@ -141,6 +141,17 @@ const VIDEOS = [
     "title": "Exploring Mixtures and Their Separation | L1",
     "subject": "Chemistry",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4960745/179820476624648210315/179820476624648210315_8210315.m3u8",
+    "pdfs": [
+      {
+        "title": "L1 Class Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//27594_161_1%20%2815%29.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Exploring Mixtures L2",
+    "subject": "Chemistry",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4961287/179829056587818210315/179829056587818210315_8210315.m3u8",
     "pdfs": []
   }
 ];
