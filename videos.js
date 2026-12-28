@@ -152,6 +152,23 @@ const VIDEOS = [
     "title": "Exploring Mixtures L2",
     "subject": "Chemistry",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4961287/179829056587818210315/179829056587818210315_8210315.m3u8",
+    "pdfs": [
+      {
+        "title": "L2 Class Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//5923714_151_1.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Early Humans and Beginning of Civilisation | L1",
+    "subject": "SST",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4962570/179847449289951304992/179847449289951304992_1304992.m3u8",
+    "pdfs": []
+  },
+  {
+    "title": "Introduction To Linear Polynomials L2",
+    "subject": "Maths",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4962373/179846270181571664920/179846270181571664920_1664920.m3u8",
     "pdfs": []
   }
 ];
