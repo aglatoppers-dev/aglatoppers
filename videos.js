@@ -170,5 +170,17 @@ const VIDEOS = [
     "subject": "Maths",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4962373/179846270181571664920/179846270181571664920_1664920.m3u8",
     "pdfs": []
+  },
+  {
+    "title": "Introduction To Linear Polynomials | L3",
+    "subject": "Maths",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4963273/179854937488681664920/179854937488681664920_1664920.m3u8",
+    "pdfs": []
+  },
+  {
+    "title": "Early Humans and Beginning of Civilisation | L2",
+    "subject": "SST",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4963431/179855960355181304992/179855960355181304992_1304992.m3u8",
+    "pdfs": []
   }
 ];
