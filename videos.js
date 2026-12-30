@@ -182,5 +182,11 @@ const VIDEOS = [
     "subject": "SST",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4963431/179855960355181304992/179855960355181304992_1304992.m3u8",
     "pdfs": []
+  },
+  {
+    "title": "Tissues L1",
+    "subject": "Biology",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4964065/179863546781758210315/179863546781758210315_8210315.m3u8",
+    "pdfs": []
   }
 ];
