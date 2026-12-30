@@ -188,5 +188,11 @@ const VIDEOS = [
     "subject": "Biology",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4964065/179863546781758210315/179863546781758210315_8210315.m3u8",
     "pdfs": []
+  },
+  {
+    "title": "Early Humans and Beginning of Civilisation L3 + Doubt Solving",
+    "subject": "SST",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4964193/179864540326241304992/179864540326241304992_1304992.m3u8",
+    "pdfs": []
   }
 ];
