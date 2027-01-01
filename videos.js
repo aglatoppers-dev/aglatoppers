@@ -169,13 +169,23 @@ const VIDEOS = [
     "title": "Introduction To Linear Polynomials L2",
     "subject": "Maths",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4962373/179846270181571664920/179846270181571664920_1664920.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "L2 Class Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6653581_161_20261228183032908.pdf"
+      }
+    ]
   },
   {
     "title": "Introduction To Linear Polynomials | L3",
     "subject": "Maths",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4963273/179854937488681664920/179854937488681664920_1664920.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "L3 Class Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//5890918_161_20261229183427491.pdf"
+      }
+    ]
   },
   {
     "title": "Early Humans and Beginning of Civilisation | L2",
@@ -187,7 +197,12 @@ const VIDEOS = [
     "title": "Tissues L1",
     "subject": "Biology",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4964065/179863546781758210315/179863546781758210315_8210315.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Tissues L1 Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//1385379_148_Tissues.pdf"
+      }
+    ]
   },
   {
     "title": "Early Humans and Beginning of Civilisation L3 + Doubt Solving",
@@ -199,6 +214,17 @@ const VIDEOS = [
     "title": "Tissues L2 ",
     "subject": "Biology",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4964747/179872185487138210315/179872185487138210315_8210315.m3u8",
+    "pdfs": [
+      {
+        "title": "Tissues L2 Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6696707_161_1%20%2819%29.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Atmosphere and Climate",
+    "subject": "SST",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4964841/179873320877781304992/179873320877781304992_1304992.m3u8",
     "pdfs": []
   }
 ];
