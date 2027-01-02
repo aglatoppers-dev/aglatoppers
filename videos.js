@@ -163,7 +163,12 @@ const VIDEOS = [
     "title": "Early Humans and Beginning of Civilisation | L1",
     "subject": "SST",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4962570/179847449289951304992/179847449289951304992_1304992.m3u8",
-    "pdfs": []
+    "pdfs": [
+      {
+        "title": "Full Notes Of All Lectures",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6391257_147_Early%20Humans%20%26%20Beginning%20of%20Civilisation%20full.pdf"
+      }
+    ]
   },
   {
     "title": "Introduction To Linear Polynomials L2",
@@ -231,6 +236,17 @@ const VIDEOS = [
     "title": "Linear Polynomial | L4",
     "subject": "Maths",
     "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4965266/179881804158521664920/179881804158521664920_1664920.m3u8",
+    "pdfs": [
+      {
+        "title": "L4 Notes",
+        "url": "https://dylnd2lqy6eys.cloudfront.net/1770981347/admin_v2/content/pdf//6724346_161_polynomials%209th%20abhay%20l4.pdf"
+      }
+    ]
+  },
+  {
+    "title": "How Forces Affect Motion L1",
+    "subject": "Physics",
+    "url": "https://dbil3go8szhu6.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4965664/179889309141658210315/179889309141658210315_8210315.m3u8",
     "pdfs": []
   }
 ];
